@@ -50,3 +50,31 @@ newmtl f_Entrada
 Kd 1.00 0.88 0.70
 Ka 0.4 0.4 0.4
 d 1
+newmtl w_Salon_1
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Salon_2
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Despacho
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Gimnasio
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Dormitorio
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Cocina
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
+newmtl w_Banera
+Kd 0.30 0.69 0.31
+Ka 0.4 0.4 0.4
+d 0.7
