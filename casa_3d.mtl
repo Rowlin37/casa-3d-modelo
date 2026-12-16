@@ -1,0 +1,52 @@
+newmtl glass
+Kd 0.81 0.89 0.87
+Ka 0.4 0.4 0.4
+d 0.25
+newmtl lamp
+Kd 1.00 0.91 0.66
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Cocina
+Kd 0.91 0.85 0.71
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Salon
+Kd 0.86 0.82 0.75
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Despacho
+Kd 0.81 0.85 0.86
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Gimnasio
+Kd 0.84 0.80 0.78
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Dormitorio
+Kd 0.88 0.84 0.91
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Pasillo
+Kd 0.93 0.94 0.95
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Banera
+Kd 0.70 0.90 0.99
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Ducha
+Kd 0.70 0.92 0.95
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Tendedero
+Kd 0.78 0.90 0.79
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Jardin
+Kd 0.65 0.84 0.65
+Ka 0.4 0.4 0.4
+d 1
+newmtl f_Entrada
+Kd 1.00 0.88 0.70
+Ka 0.4 0.4 0.4
+d 1
